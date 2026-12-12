@@ -1,0 +1,14 @@
+
+{
+  "name": "ultimate-football-2027-main-server-2",
+  "version": "1.0.0",
+  "description": "ULTIMATE FOOTBALL 2027 Main Football Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "colyseus": "^0.16.5"
+  }
+}
