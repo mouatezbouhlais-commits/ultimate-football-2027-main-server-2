@@ -7,11 +7,8 @@ const app = express();
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.json({
-    game: "ULTIMATE FOOTBALL 2027",
-    server: "MAIN SERVER 2",
-    status: "online",
-    version: "2.0.0"
+  res.sendFile(__dirname + "/index.html");
+});
   });
 });
 
