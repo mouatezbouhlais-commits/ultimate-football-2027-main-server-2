@@ -9,8 +9,8 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.sendFile(__dirname + "/index.html");
 });
-  });
-});
+  
+
 
 app.get("/health", (req, res) => {
   res.json({ status: "healthy" });
